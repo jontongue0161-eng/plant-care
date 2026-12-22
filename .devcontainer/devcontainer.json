@@ -1,0 +1,13 @@
+{
+  "name": "Plant Care",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "echo \"export PS1='plant-care \\$ '\" >> ~/.bashrc",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.gpuAcceleration": "off",
+        "workbench.startupEditor": "none"
+      }
+    }
+  }
+}
