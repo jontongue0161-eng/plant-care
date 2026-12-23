@@ -1,0 +1,9 @@
+name: Watering reminder
+on: workflow_dispatch
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    env:
+      API_KEY: demo-not-a-real-key
+    steps:
+      - run: echo "Time to water the plants"
