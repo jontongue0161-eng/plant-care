@@ -1,6 +1,6 @@
 PLANTS = [
     ("Basil", 2, 3),
-    ("Fern", 4, 1),
+    ("Fern", 4, 5),
     ("Cactus", 14, 6),
     ("Peace lily", 7, 9),
 ]
